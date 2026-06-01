@@ -1,0 +1,2 @@
+2300,Ayush,16,Medical science
+2301,Alpha,17,Engineering
